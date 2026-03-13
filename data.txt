@@ -1,0 +1,11 @@
+TCP uses a three way handshake to establish connection.
+
+HTTP is a protocol used for communication between web clients and servers.
+
+DNS converts domain names into IP addresses.
+
+Machine learning is a subset of artificial intelligence.
+
+An operating system manages computer hardware and software resources.
+
+A database stores and manages structured data efficiently.
